@@ -12,4 +12,4 @@ Số dòng tính theo bản agent giao ở commit `07d42da`.
 
 Codex nhận yêu cầu sửa 3 lỗi đã nêu, chạy các lệnh kiểm tra trong bảng và ghi lại kết quả.
 
-Số lượt gửi agent sửa mã: 1 lượt Codex trong cuộc trò chuyện này. Nhật ký trước đó ghi 1 lượt Claude Code, chưa xác minh.
+Số lượt gửi Codex để sửa mã nguồn trong cuộc trò chuyện này: 1.
